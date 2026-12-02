@@ -1,8 +1,546 @@
 {
  "week": {
-  "from": "2026-11-25",
-  "to": "2026-12-01"
+  "from": "2026-12-02",
+  "to": "2026-12-08"
  },
- "count": 0,
- "rows": []
+ "count": 33,
+ "rows": [
+  {
+   "code": "403988",
+   "name": "Nutra Naturals Daily Greens & Reds Powder",
+   "brand": "Nutra Naturals",
+   "size": "150g",
+   "pct": 50,
+   "category": "HEALTH FOODS",
+   "packClaim": "ORGANIC,VEGAN",
+   "suitableFor": "",
+   "descriptionVegan": [
+    "- Gluten Free & Vegan"
+   ],
+   "ingredients": "Super Greens (36 %) (Alfalfa*, Spirulina*, Kale*, Chlorella*, Broccoli*, Spinach*, Tasmanian Kelp*), Super Reds (12 % ) (Blueberry*, Açai*, Strawberry*, Pomegranate, Beetroot*, Goji Berry*, Seabuckthorn), Inulin*, Marine Minerals (Arctic Sea Algae*, Arctic Sea Salt), Natural Plant Based Flavours, Pineapple, Lemon, Apple*, Camu Camu*, Wholefood Vitamin & Mineral Extracts [Broccoli, Spinach, Kale, Pumpkin, Sweet Potato, Sunflower Seeds, Cranberry, Chlorella, Adaptogenic Mushrooms (Maitake Mushroom, Shiitake Mushroom)], Green Banana Starch*, Digestive Enzymes (Protease, Amylase, Lipase, Cellulase, Lactase), Natural Sweetener (Thaumatin). *Certified Organic Ingredients",
+   "mayContain": "Crustacean, Egg, Fish, Milk, Tree Nuts, Sesame, Soy, Lupin, Pine Nut, Almond, Cashew, Hazelnut, Macadamia, Pecan, Brazil Nut, Pistachio, Walnut, Mollusc",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/403988.jpg"
+   ]
+  },
+  {
+   "code": "687035",
+   "name": "Nescafe Gold Original Soluble Instant Coffee Jar",
+   "brand": "Nescafe",
+   "size": "100g",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [
+    "Made with responsibly sourced coffee and suitable for vegetarian and vegan diets",
+    "NESCAFE Gold Original is suitable for vegetarian and vegan diets"
+   ],
+   "ingredients": "<p>100% Soluble Coffee. Made from Arabica and Robusta Beans.</p>",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/687035.jpg"
+   ]
+  },
+  {
+   "code": "688715",
+   "name": "Nescafe Gold Smooth Soluble Instant Coffee",
+   "brand": "Nescafe",
+   "size": "90g",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "<p>Soluble coffee with finely ground roasted coffee (5%)</p>",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/688715.jpg"
+   ]
+  },
+  {
+   "code": "651190",
+   "name": "Haldiram's Cocktail Samosa",
+   "brand": "Haldiram's",
+   "size": "20 pack",
+   "pct": 42,
+   "category": "FROZEN MEALS",
+   "packClaim": "VEGETARIAN",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "wheat flour (35%), potatoes (32%), refined sunflower oil, water, green peas, interesterified vegetable fat (sesame oil, palm oil), salt, green chilli, coriander leaves, and a spice blend of coriander, cumin, red chilli powder, mango powder, black pepper, turmeric, ajwain, and carom seeds. The Pudina Chutney is made from coriander leaves (34%), water, mint leaves, green chilli, peanuts, cashews, salt, black salt, cumin, and fresh lime juice. The Khatti Meethi Chutney includes sugar (50%), water, dried mango slices, salt, red chilli powder, ginger powder, and spices like coriander, cumin, black pepper, cardamom, clove, and cinnamon",
+   "mayContain": "Milk, Tree Nuts",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/651190.jpg"
+   ]
+  },
+  {
+   "code": "222618",
+   "name": "Campos King St Aluminium Coffee Capsules",
+   "brand": "Campos",
+   "size": "10 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Nothing but Specialty Coffee",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/222618.jpg"
+   ]
+  },
+  {
+   "code": "6071475",
+   "name": "Campos Liquid Coffee Sachets Vanilla",
+   "brand": "Campos",
+   "size": "8 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Liquid coffee extract 75% (Soluble coffee solids 6.6%), Water, Flavourings, Acidity regulators (340, 500).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6071475.jpg"
+   ]
+  },
+  {
+   "code": "309607",
+   "name": "Twinings Live Well Metabolism+ Flavoured Infusions",
+   "brand": "Twinings",
+   "size": "20 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "VEGAN",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Peppermint (36%), Green Tea (36%), Nettle (8%), Gi nger Root (5%), Natural Peppermint Flavouring (5%) , Natural Flavourings, Cinnamon Bark (3%), Mineral (Zinc).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/309607.jpg"
+   ]
+  },
+  {
+   "code": "226882",
+   "name": "Twinings Live Well Cleanse Tea Bags",
+   "brand": "Twinings",
+   "size": "18 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Ginger (50%), Lemon Flavouring (15%), Turmeric (10%), Cinnamon, Cloves, Liquorice Root (5%), Bacillus Coagulans GBI-30 6086 (4%), Ginger Flavouring (2%).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/226882.jpg"
+   ]
+  },
+  {
+   "code": "226199",
+   "name": "Twinings Live Well Digest Tea Bags",
+   "brand": "Twinings",
+   "size": "22 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Turmeric (45%), Lemongrass, Star Anise (10%), Liqo urice Root, Orange Peel (5%), Orange Flavouring (5 %).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/226199.jpg"
+   ]
+  },
+  {
+   "code": "21662",
+   "name": "Zooper Dooper Cosmic Ice Blocks Mix",
+   "brand": "Zooper Dooper",
+   "size": "70mL x 24 pack",
+   "pct": 50,
+   "category": "CANNED FRUIT / DESSERTS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "WATER, SUGAR, ACIDITY REGULATOR (CITRIC ACID), FLAVOURS, COLOURS 150d (COLA), 122 (RASPBERRY), 110 (ORANGE); 122, 133 (BLACKCURRANT); 123 (FAIRY FLOSS); 102, 110 (PINEAPPLE); 102, 133 (LIME); 133 (BUBBLEGUM), PRESERVATIVES (202, 211, 223 (SULPHITES)).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/021662.jpg"
+   ]
+  },
+  {
+   "code": "180105",
+   "name": "Zooper Dooper Space Freeze Ice Blocks Mix Sugar Free",
+   "brand": "Zooper Dooper",
+   "size": "70mL x 24 pack",
+   "pct": 50,
+   "category": "CANNED FRUIT / DESSERTS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Water, Sweeteners (Erythritol, Ste Viol Glycosides ,(Stevia)), Food Acid (Citric Acid), Flavours, Co l ,ours 150D (Cola); 122 133 (Blackcurrant); 122 ( Ra s,pberry); 110 (Tropical); 133 (Blue Lemonade ); 12 3,(Marshmallow), Preservatives (202, 211, 22 3) .",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/180105.jpg"
+   ]
+  },
+  {
+   "code": "6033684",
+   "name": "Zooper Dooper Cola Ice Blocks Mix",
+   "brand": "Zooper Dooper",
+   "size": "70mL x 24 pack",
+   "pct": 50,
+   "category": "CANNED FRUIT / DESSERTS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "WATER, SUGAR, ACIDITY REGULATOR (CITRIC ACID), FLAVOURS, COLOR (150d), PRESERVATIVES [202, 211, 223 (SULPHITES)]",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6033684.jpg"
+   ]
+  },
+  {
+   "code": "511124",
+   "name": "Zooper Dooper Ice Blocks Sourz",
+   "brand": "Zooper Dooper",
+   "size": "70mL x 24 pack",
+   "pct": 50,
+   "category": "CANNED FRUIT / DESSERTS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Water, Sugar, Acidity Regulators (Malic Acid, Citric Acid), Flavours, Colours 122,133 (Blackcurrant, Grape); 122 (Raspberry); 102 133 (Apple); 129 (Watermelon); 102 (Lemon), Preservatives 202, 211, 223 (Sulphites).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/511124.jpg"
+   ]
+  },
+  {
+   "code": "6052260",
+   "name": "Takis Dragon Sweet Chilli Tortilla Chips",
+   "brand": "Takis",
+   "size": "190g",
+   "pct": 50,
+   "category": "SNACKS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "CORNFLOUR, PALM AND SOYBEAN OIL, SEASONING (MALTODEXTRIN SUGAR, SALT, POTASSIUM CHLORIDE, YEAST HYDROLYZED, ACID (CITRIC ACID), FLAVOURINGS, COLOURS (FRUITS AND VEGETABLES JUICES, PAPRIKA EXTRACT), ANTICAKING AGENT (SILICON DIOXIDE)",
+   "mayContain": "Milk, Gluten, Soy",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6052260.jpg"
+   ]
+  },
+  {
+   "code": "6026749",
+   "name": "Bega Whipped Peanut Butter",
+   "brand": "Bega",
+   "size": "375g",
+   "pct": 50,
+   "category": "JAMS / SPREADS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Roasted Peanuts (85%), Vegetable Oil (Antioxidant (320)), Sugar, Salt.",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6026749.jpg"
+   ]
+  },
+  {
+   "code": "6077155",
+   "name": "Bega Creamy Caramel Peanut Spread",
+   "brand": "Bega",
+   "size": "325g",
+   "pct": 50,
+   "category": "JAMS / SPREADS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "ROASTED PEANUTS(81%),SUGAR,VEGETABLE OIL(ANTIOXIDANT(307b)),FLAVOUR,SALT.",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6077155.jpg"
+   ]
+  },
+  {
+   "code": "6080377",
+   "name": "Skittles Jellies Fruit Pandas Lollies",
+   "brand": "Skittles",
+   "size": "120g",
+   "pct": 50,
+   "category": "CONFECTIONERY",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "GLUCOSE SYRUP, SUGAR, WATER, THICKENER (407), ACIDITY REGULATORS (331, 330, 296), FLAVOURS, APPLE JUICE CONCENTRATE, GLAZING AGENT (VEGETABLE OIL, 903), COLOURS (129, 102, 133, 110).",
+   "mayContain": "Crustacean, Fish, Milk, Tree Nuts, Gluten, Soy, Wheat",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6080377.jpg"
+   ]
+  },
+  {
+   "code": "6078131",
+   "name": "Bega Raspberry Marshmallow Peanut Spread",
+   "brand": "Bega",
+   "size": "325g",
+   "pct": 50,
+   "category": "JAMS / SPREADS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "ROASTED PEANUTS(82%),SUGAR,VEGETABLE OIL(ANTIOXIDANT(307b)),FLAVOUR,SALT.",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6078131.jpg"
+   ]
+  },
+  {
+   "code": "6097320",
+   "name": "Cottee's Cola Cordial",
+   "brand": "Cottee's",
+   "size": "1L",
+   "pct": 50,
+   "category": "CORDIAL / DRINK BASES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Ingredients: Water, Sugar, Food Acid (Citric Acid), Colour (Caramel IV (Sulphites)), Flavours, Preservatives (Sodium Benzoate, Sodium Metabisulphite (Sulphites)), Natural Sweetener (Steviol Glycosides).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6097320.jpg"
+   ]
+  },
+  {
+   "code": "6096372",
+   "name": "Cottee's Bubble Gum Cordial",
+   "brand": "Cottee's",
+   "size": "1L",
+   "pct": 50,
+   "category": "CORDIAL / DRINK BASES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Ingredients: Water, Sugar, Food Acids (Citric Acid, Sodium Citrate), Flavours, Preservatives (Sodium Benzoate, Sodium Metabisulphite (Sulphites), Natural Sweetener (Steviol Glycosides), Colours (Sunset Yellow FCF, Carmoisine).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6096372.jpg"
+   ]
+  },
+  {
+   "code": "6058367",
+   "name": "McCain Hash Browns Airfryer Triangle",
+   "brand": "McCain",
+   "size": "525g",
+   "pct": 50,
+   "category": "FREEZER - VEGETABLES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Potato (88%), Canola Oil, Salt, Potato Flake, Acidity Regulator (450), Dextrose.",
+   "mayContain": "Sulphites, Gluten, Wheat",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6058367.jpg"
+   ]
+  },
+  {
+   "code": "195005",
+   "name": "Smith's Double Crunch Potato Chips Original",
+   "brand": "Smith's",
+   "size": "150g",
+   "pct": 50,
+   "category": "SNACKS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Potatoes (71%), Sunflower Oil and/or Canola Oil, Salt, Mineral Salt (Potassium Chloride), Antioxidants (Tocopherols, Ascorbic Acid, Rosemary Extract, Citric Acid).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/195005.jpg"
+   ]
+  },
+  {
+   "code": "6076278",
+   "name": "Smith's Double Crunch Potato Chips Spicy Pickle",
+   "brand": "Smith's",
+   "size": "150g",
+   "pct": 50,
+   "category": "SNACKS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Potatoes (64%), Canola Oil and/or Sunflower Oil, Maltodextrin, Natural Flavour, Salt, Mineral Salt (Potassium Chloride), Spices (Chilli, Fennel Seeds), Onion Powder, Herb (Parsley), Garlic Powder, Yeast Extract, Natural Colour (Paprika Extract), Antioxidants (Tocopherols, Ascorbic Acid, Rosemary Extract, Citric Acid).",
+   "mayContain": "Milk, Soy",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6076278.jpg"
+   ]
+  },
+  {
+   "code": "6059367",
+   "name": "Arnott's Shapes Light & Crispy Vinegar & Sea Salt Crackers",
+   "brand": "Arnott's",
+   "size": "120g",
+   "pct": 50,
+   "category": "BISCUITS",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Wheat Flour, Vegetable Oil, Dried Potatoes, Starch (Maize), Natural Flavour, Sugar, Yeast, Mineral Salt (E508), Sea Salt (0.5%), Acidity Regulator (E330), Rice Flour, Yeast Extract, Food Colours (Caramel I, Copper Chlorophyll), Emulsifier (Soy Lecithin), Balsamic Vinegar (0.01%), Antioxidant (Rosemary Extract).",
+   "mayContain": "Egg, Milk, Tree Nuts, Peanuts, Sesame",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6059367.jpg"
+   ]
+  },
+  {
+   "code": "6033396",
+   "name": "Al'Fez Shawarma Spice Mix",
+   "brand": "Al'Fez",
+   "size": "25g",
+   "pct": 40,
+   "category": "ETHNIC / GOURMET FOOD",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [
+    "Vegan"
+   ],
+   "ingredients": "Ground Spices Coriander (12%), Cumin, Paprika, Smoked Paprika (6%), Turmeric, Cinnamon, Black Pepper, Clove (2%), Salt, Onion Powder, Garlic Powder (10%), Mushroom Powder (Maltodextrin, Concentrated Mushroom Juice), Anticaking Agent (Silicon Dioxide), Oregano.",
+   "mayContain": "Milk, Tree Nuts, Peanuts, Gluten, Soy, Wheat",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6033396.jpg"
+   ]
+  },
+  {
+   "code": "6033390",
+   "name": "Al'Fez Kofta Kebab Spice Mix",
+   "brand": "Al'Fez",
+   "size": "25g",
+   "pct": 40,
+   "category": "ETHNIC / GOURMET FOOD",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [
+    "Vegan"
+   ],
+   "ingredients": "Ground Spices Coriander (17%), Cumin, Turmeric, Paprika (6%), Cardamom (5%), Black Pepper (3%), Allspice, Salt, Garlic Powder (12%), Onion Powder, Mushroom Powder (Maltodextrin, Concentrated Mushroom Juice), Anticaking Agent (Silicon Dioxide), Mint (0.5%).",
+   "mayContain": "Milk, Tree Nuts, Peanuts, Gluten, Soy, Wheat",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6033390.jpg"
+   ]
+  },
+  {
+   "code": "634292",
+   "name": "Schweppes Natural Mineral Sparkling Water",
+   "brand": "Schweppes",
+   "size": "1.1L",
+   "pct": 50,
+   "category": "LIFESTYLE/WATER NON CARBONATED",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Natural Mineral Water.",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/634292.jpg"
+   ]
+  },
+  {
+   "code": "6023707",
+   "name": "Schweppes Zero Sugar Lime & Lemon Sparkling Mineral Water",
+   "brand": "Schweppes",
+   "size": "1.1L",
+   "pct": 50,
+   "category": "LIFESTYLE/WATER NON CARBONATED",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "CARBONATED MINERAL WATER, FOOD ACID (CITRIC ACID), NATURAL FLAVOURS.",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6023707.jpg"
+   ]
+  },
+  {
+   "code": "6023633",
+   "name": "Schweppes Zero Sugar Passion & Pineapple Sparkling Mineral Water",
+   "brand": "Schweppes",
+   "size": "1.1L",
+   "pct": 50,
+   "category": "LIFESTYLE/WATER NON CARBONATED",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "CARBONATED MINERAL WATER, NATURAL FLAVOURS, FOOD A CID (CITRIC ACID).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6023633.jpg"
+   ]
+  },
+  {
+   "code": "80533",
+   "name": "Schweppes Zero Sugar Blood Orange Mango Sparkling Mineral Water",
+   "brand": "Schweppes",
+   "size": "1.1L",
+   "pct": 50,
+   "category": "LIFESTYLE/WATER NON CARBONATED",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Carbonated Mineral Water, Food Acid (Citric Acid), Natural Flavours.",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/080533.jpg"
+   ]
+  },
+  {
+   "code": "6066302",
+   "name": "Twinings Cold Infusions Raspberry & Lime",
+   "brand": "Twinings",
+   "size": "4 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "Hibiscus, Natural Flavours (including Natural Raspberry Flavour 11%, Natural Lime Flavour 2.5%), Lemon Peel, Apple Pieces, Liquorice Root, Beetroot, Peppermint Extract, Raspberry Pieces 1.5%, Natural Sweetener (Steviol Glycosides (derived from stevia leaves)).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6066302.jpg"
+   ]
+  },
+  {
+   "code": "6066238",
+   "name": "Twinings Cold Infusions Mango & Passionfruit",
+   "brand": "Twinings",
+   "size": "4 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "White Hibiscus, Natural Flavours, Natural Passionfruit Flavour 10%, Apple Pieces, Chicory Root, Mango Pieces 2%, Passionfruit Pieces 1%, Natural Sweetener (Steviol Glycosides (derived from stevia leaves)).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6066238.jpg"
+   ]
+  },
+  {
+   "code": "6066360",
+   "name": "Twinings Cold Infusions Lemon & Ginger",
+   "brand": "Twinings",
+   "size": "4 pack",
+   "pct": 50,
+   "category": "BEVERAGES",
+   "packClaim": "",
+   "suitableFor": "",
+   "descriptionVegan": [],
+   "ingredients": "White Hibiscus, Natural Lemon Flavour 17%, Apple Pieces, Natural Flavours (including Natural Ginger Flavour 6.5%), Ginger Root 11%, Liquorice Root, Lemon Peel 5%, Chicory Root, Natural Sweetener (Steviol Glycosides (derived from stevia leaves)).",
+   "mayContain": "",
+   "images": [
+    "https://cdn1.woolworths.media/content/wowproductimages/large/6066360.jpg"
+   ]
+  }
+ ]
 }
