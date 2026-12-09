@@ -1,1 +1,1 @@
-APIFY_TOKEN: OK (119 half-price vegan-tagged, 257 from searches; $1.5 credit left before this run)
+APIFY_TOKEN: only 0 items came back (credit may have run out mid-run), trying the next key
